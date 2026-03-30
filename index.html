@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Chiltan Nights Hub | The Modern Maître D’</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                colors: {
+                  "secondary": "#5f5e5e",
+                  "on-surface": "#1c1b1b",
+                  "inverse-on-surface": "#f3f0ef",
+                  "on-primary-fixed-variant": "#5c4300",
+                  "surface-container-low": "#f6f3f2",
+                  "tertiary": "#006879",
+                  "surface-container": "#f0edec",
+                  "surface-tint": "#795900",
+                  "inverse-surface": "#313030",
+                  "tertiary-container": "#04dcff",
+                  "outline": "#827660",
+                  "on-background": "#1c1b1b",
+                  "on-primary": "#ffffff",
+                  "primary-container": "#ffbf00",
+                  "on-error-container": "#93000a",
+                  "primary": "#004e5c",
+                  "on-primary": "#ffffff",
+                  "primary-container": "#ffdfa0",
+                  "on-primary-container": "#001f26",
+                  "secondary": "#ffbf00",
+                  "on-secondary": "#001f26",
+                  "surface": "#fcf9f8",
+                  "on-surface": "#001f26",
+                  "background": "#fcf9f8",
+                  "outline": "#004e5c",
+                  "surface-container-low": "#fff9e6",
+                },
+                fontFamily: {
+                  "headline": ["Epilogue"],
+                  "body": ["Manrope"],
+                  "label": ["Manrope"]
+                },
+                borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+              },
+            },
+          }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container opacity-0 transition-opacity duration-1000">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-[#1a1a1a] border-b border-white/5 shadow-2xl" id="navbar">
+        <div class="flex flex-col md:flex-row justify-between items-center px-8 py-3 max-w-7xl mx-auto gap-4">
+            <div class="flex items-center gap-8 overflow-x-auto no-scrollbar w-full md:w-auto justify-center">
+                <a class="text-[11px] font-black tracking-widest uppercase text-secondary border-b-2 border-secondary pb-1" href="#home">HOME</a>
+                <a class="text-[11px] font-black tracking-widest uppercase text-white hover:text-secondary transition-colors" href="#menu">MENU</a>
+                <a class="text-[11px] font-black tracking-widest uppercase text-white hover:text-secondary transition-colors" href="#story">OUR STORY</a>
+                <a class="text-[11px] font-black tracking-widest uppercase text-white hover:text-secondary transition-colors" href="#gallery">GALLERY</a>
+                <a class="text-[11px] font-black tracking-widest uppercase text-white hover:text-secondary transition-colors" href="#reservations">BOOK A TABLE</a>
+                <a class="text-[11px] font-black tracking-widest uppercase text-white hover:text-secondary transition-colors" href="#contact">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- New Mockup Hero Section -->
+        <section id="home" class="relative min-h-[90vh] bg-[#fdf6cf] pt-24 overflow-hidden flex flex-col justify-between">
+            <!-- Title & Delivery Area -->
+            <div class="max-w-7xl mx-auto w-full px-8 flex flex-col items-center">
+                <div class="w-full flex justify-end mb-8">
+                    <div class="text-right flex items-center gap-4">
+                        <div class="text-[11px] font-black text-[#33475b] leading-tight">
+                            823-277355 / 0134/44750
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <span class="material-symbols-outlined text-3xl text-[#33475b]">electric_moped</span>
+                            <span class="text-[9px] font-black text-[#33475b] uppercase tracking-tighter">Delivery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mb-16">
+                    <h1 class="text-[clamp(3rem,15vw,10rem)] font-black text-[#33475b] leading-none tracking-tighter mb-4 animate-reveal" style="font-family: 'Epilogue', sans-serif;">
+                        CHILTAN NIGHTS
+                    </h1>
+                    
+                    <!-- Center Logo Mimic -->
+                    <div class="flex flex-col items-center gap-2 mb-12">
+                         <div class="relative">
+                            <span class="material-symbols-outlined text-6xl text-[#33475b]">terrain</span>
+                            <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-3xl text-[#006879]">restaurant</span>
+                                <span class="font-headline font-black text-2xl text-[#006879] tracking-tighter">CHILTAN</span>
+                            </div>
+                         </div>
+                         <div class="mt-4 text-[#33475b] font-medium text-lg">Chiltan Nights</div>
+                         <!-- Urdu Placeholder -->
+                         <div class="text-zinc-500 font-bold text-sm tracking-widest mt-1 opacity-60">چلتن نائٹس</div>
+                    </div>
+                </div>
+
+                <!-- Three Main Categories -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 w-full max-w-5xl mb-20">
+                    <div class="flex items-center justify-center gap-6 group cursor-pointer hover:scale-105 transition-transform">
+                        <h2 class="text-4xl md:text-5xl font-black text-[#33475b] tracking-tighter">BAR.B.Q</h2>
+                        <span class="material-symbols-outlined text-5xl text-[#33475b] group-hover:rotate-12 transition-transform">skillet</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-6 group cursor-pointer hover:scale-105 transition-transform">
+                        <h2 class="text-4xl md:text-5xl font-black text-[#33475b] tracking-tighter">FAST FOOD</h2>
+                        <span class="material-symbols-outlined text-5xl text-[#33475b] group-hover:bounce transition-all">lunch_dining</span>
+                    </div>
+                    <div class="flex items-center justify-center gap-6 group cursor-pointer hover:scale-105 transition-transform">
+                        <h2 class="text-4xl md:text-5xl font-black text-[#33475b] tracking-tighter">CHAI PARATHA</h2>
+                        <span class="material-symbols-outlined text-5xl text-[#33475b] group-hover:-rotate-12 transition-transform">coffee</span>
+                    </div>
+                </div>
+
+                <div class="mb-12">
+                    <a href="#menu" class="px-10 py-5 bg-[#4a3b2b] text-white font-black text-xs tracking-widest uppercase hover:bg-black transition-all shadow-xl">
+                        VIEW OUR MENU
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bottom Stripe Info -->
+            <div class="w-full bg-[#0a0a0a] py-3 text-white">
+                <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center text-[10px] font-black tracking-widest gap-4">
+                    <div class="flex items-center gap-2">
+                        <span class="text-secondary uppercase">Contact:</span> 0123-3753-4570
+                    </div>
+                    <div class="flex items-center gap-6 text-zinc-400">
+                        <a href="#" class="hover:text-white transition-colors">CHILTAN NIGHTS</a>
+                        <span class="text-zinc-700">|</span>
+                        <a href="#" class="hover:text-white transition-colors uppercase">LOCATION</a>
+                        <span class="text-zinc-700">|</span>
+                        <a href="#" class="hover:text-white transition-colors uppercase">SHAMAB</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Food Preview Strip -->
+            <div class="grid grid-cols-3 md:grid-cols-3 h-48 border-t-4 border-[#0a0a0a]">
+                <div class="overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9-k7TE9be76oZL6TZBdAZ4NVdAPKuJF9Z4ytY6YMajYDARUwYHABxTV9rKeYiRWoZkefqdk766y11Qa2veGIdB7ePDBevcyZmQOpp6XGd8KqFUGFB8y2xUYVG-islFFVcR0EdNcNGzsyXrRuhp32suk6oMWA9IrLKBvh6p3FDi4r_dQAnsklMFt2ZLbdLtu6D_1VnR3UNNFywvzD-S8SAI3Xv2I4qQ4wypOcXaV8gL-9tcEFmN2EOw7aRHRk7hmv1i4VNGIiH9aUZ" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden border-x-4 border-[#0a0a0a]">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh8PFxYOftC24uwB5_moiCAiJ-KzVLrQWi6X47l2b8MW0UlbZlyS_ShMixrskjTbRgzCc9wWixpoAI9QORRLEdINXZpWihFX0MCio2cwHImXeKQOEhF9fEos7GzJ5hJmi7Xe-6GbAhv9ow4WrDEtza-r7kw9LBz8lt2wE12NY0cw1d_G-ky4Yfdmzne6CPkTEyn33ivTSjDlTX8Ywb4bxTsem5uAZ375Av6pP6j3Se4ugFRpm6KTI4EZe6u2Syg6hRhYe_P74YFFyt" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden">
+                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAciX87jkGGfQ9X4AUCmqGOni11nGIF5pWF15MWzPKjO6UiHttpxVkHsfLxS6fFPI-UDj56JjOXSqrrThfezZ60Tq9c5VgxkI4hKgzFvZd-4KTOUpa42IEMhzKNk7y_T4asQi4ZQTDjP1vzSoDr5y0mMPkRmZgBo89OefpVcW5z3ToRWue1R60mRwsXXwKVJLSwbLXcAH-kBMyztBNPezSm5uymnZ3Tj6ilXo4s2i37i9oose15jw2xh6zv7cZfe7bQNmAVnBdePqWj" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Grid Highlights -->
+        <section class="py-32 px-6 bg-surface">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 md:h-[800px]">
+                    <div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-3xl h-[400px] md:h-full">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh8PFxYOftC24uwB5_moiCAiJ-KzVLrQWi6X47l2b8MW0UlbZlyS_ShMixrskjTbRgzCc9wWixpoAI9QORRLEdINXZpWihFX0MCio2cwHImXeKQOEhF9fEos7GzJ5hJmi7Xe-6GbAhv9ow4WrDEtza-r7kw9LBz8lt2wE12NY0cw1d_G-ky4Yfdmzne6CPkTEyn33ivTSjDlTX8Ywb4bxTsem5uAZ375Av6pP6j3Se4ugFRpm6KTI4EZe6u2Syg6hRhYe_P74YFFyt" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent flex flex-col justify-end p-10">
+                            <h3 class="text-white text-4xl font-black font-headline mb-4">Exquisite Vibe</h3>
+                            <p class="text-white/60 mb-8 font-medium max-w-sm">Immerse yourself in our carefully curated atmosphere where every detail tells a story of hospitality.</p>
+                            <span class="text-white text-xs font-black tracking-widest uppercase flex items-center gap-2 group-hover:gap-4 transition-all">Explore our Space <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2 relative group overflow-hidden rounded-3xl bg-primary-container p-12 flex flex-col justify-center min-h-[300px]">
+                        <h2 class="text-5xl md:text-6xl font-black font-headline text-on-primary-container leading-none mb-6">WHERE TRADITION MEETS <span class="text-primary italic">ARTISTRY</span></h2>
+                        <p class="text-on-primary-container/70 text-lg md:text-xl leading-relaxed max-w-md font-medium">Every dish is a masterpiece, crafted with passion and heritage from the finest local ingredients.</p>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-3xl h-[300px] md:h-full">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9-k7TE9be76oZL6TZBdAZ4NVdAPKuJF9Z4ytY6YMajYDARUwYHABxTV9rKeYiRWoZkefqdk766y11Qa2veGIdB7ePDBevcyZmQOpp6XGd8KqFUGFB8y2xUYVG-islFFVcR0EdNcNGzsyXrRuhp32suk6oMWA9IrLKBvh6p3FDi4r_dQAnsklMFt2ZLbdLtu6D_1VnR3UNNFywvzD-S8SAI3Xv2I4qQ4wypOcXaV8gL-9tcEFmN2EOw7aRHRk7hmv1i4VNGIiH9aUZ" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="text-white font-black tracking-widest uppercase text-xs">Authentic Delights</span>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-3xl h-[300px] md:h-full flex items-center justify-center bg-zinc-900 border-2 border-primary/20">
+                        <div class="text-center p-10">
+                            <p class="text-primary text-5xl font-black font-headline mb-2">24/7</p>
+                            <p class="text-white/50 text-xs font-black tracking-[0.3em] uppercase">Service Excellence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="py-32 bg-surface-container-low overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-24 gap-8">
+                    <div class="max-w-2xl">
+                        <h2 class="text-7xl md:text-8xl font-black font-headline tracking-tighter leading-none mb-6">CHEF'S <br/> SELECTION</h2>
+                        <p class="text-secondary text-xl font-medium">Fine-tuned seasonal offerings that define the heritage of local cuisine.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="menu-tab-btn active" data-category="bbq">BBQ & Mains</button>
+                        <button class="menu-tab-btn" data-category="fastfood">Rolls & Burgers</button>
+                        <button class="menu-tab-btn" data-category="breakfast">Breakfast & Tea</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-16" id="menu-items">
+                    <!-- BBQ & Mains -->
+                    <div class="group menu-item" data-category="bbq">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Chicken White Handi</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 1,600</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Creamy chicken curry prepared with a rich blend of yogurt, cream, and aromatic white spices.</p>
+                    </div>
+
+                    <div class="group menu-item" data-category="bbq">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Mutton Shinwari Karahi</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 3,200</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Authentic Shinwari mutton cooked in salt, tomatoes, and green chilies for a pure meaty taste.</p>
+                    </div>
+
+                    <div class="group menu-item" data-category="bbq">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Chicken Malai Boti</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 500</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Tender chunks of chicken marinated in cream and mild spices, grilled to smoky perfection.</p>
+                    </div>
+
+                    <div class="group menu-item" data-category="bbq">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Beef Seekh Kabab</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 450</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Spiced minced beef skewers, hand-crafted and flame-grilled for an authentic smoky depth.</p>
+                    </div>
+
+                    <!-- Rolls & Fast Food -->
+                    <div class="group menu-item hidden" data-category="fastfood">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Chicken Cheese Roll</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 200</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Succulent chicken wrapped with premium cheese in a crispy paratha roll.</p>
+                    </div>
+
+                    <div class="group menu-item hidden" data-category="fastfood">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Zinger Cheese Burger</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 380</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Signature crispy chicken fillet with molten cheese, fresh lettuce, and house sauce.</p>
+                    </div>
+
+                    <div class="group menu-item hidden" data-category="fastfood">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Quarter Broast</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 450</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Deep-fried golden chicken, perfectly seasoned and served with crispy fries and garlic dip.</p>
+                    </div>
+
+                    <div class="group menu-item hidden" data-category="fastfood">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Club Cheese Sandwich</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 450</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Triple-layered delight with grilled chicken, eggs, cheese, and fresh garden greens.</p>
+                    </div>
+
+                    <!-- Breakfast & Tea -->
+                    <div class="group menu-item hidden" data-category="breakfast">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Halwa Puri Nashta</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 120</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">A traditional morning feast featuring crispy poris, sweet halwa, and savory channa.</p>
+                    </div>
+
+                    <div class="group menu-item hidden" data-category="breakfast">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Chicken Cheese Paratha</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 300</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Heavy, buttery paratha stuffed with spicy chicken and melting layers of cheese.</p>
+                    </div>
+
+                    <div class="group menu-item hidden" data-category="breakfast">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Kashmiri Chai</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 250</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">The iconic pink tea, brewed with nuts and spices for a royal winter experience.</p>
+                    </div>
+
+                    <div class="group menu-item hidden" data-category="breakfast">
+                        <div class="flex justify-between items-baseline mb-4 border-b border-zinc-200 pb-4 group-hover:border-primary transition-all duration-500">
+                            <h3 class="text-2xl font-black font-headline text-on-surface">Premium Masala Chai</h3>
+                            <span class="text-xl font-bold text-primary">Rs. 250</span>
+                        </div>
+                        <p class="text-secondary text-lg leading-relaxed font-medium">Our secret blend of spices brewed to perfection for a soul-warming finish.</p>
+                    </div>
+                </div>
+
+                <div class="mt-24 flex justify-center">
+                    <button class="px-16 py-6 bg-black text-white font-black tracking-widest uppercase text-sm rounded-full hover:scale-105 active:scale-95 transition-all shadow-2xl">Full Menu Discovery</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-32 px-6 bg-white overflow-hidden relative">
+            <div class="max-w-7xl mx-auto relative z-10">
+                <div class="flex flex-col items-center mb-20">
+                    <span class="text-primary text-xs font-black tracking-[0.5em] uppercase mb-4">Feedback</span>
+                    <h2 class="text-6xl font-black font-headline text-center">VOICES OF <br/> OUR GUESTS</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-surface-container-low p-12 rounded-3xl border border-black/5 hover:shadow-2xl transition-all h-full flex flex-col justify-between">
+                        <p class="text-2xl italic font-medium leading-relaxed mb-10">"The ambiance is unmatched. The service makes you feel like royalty, and the handi is the best I've had in Hub."</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center font-black text-xl">AK</div>
+                            <div>
+                                <p class="font-black text-sm uppercase tracking-wider">Ahmed Khan</p>
+                                <p class="text-zinc-500 text-xs font-bold uppercase tracking-widest">Local Guide</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More cards here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Location/Contact -->
+        <section id="reservations" class="py-32 px-6 bg-surface-container-highest">
+            <div class="max-w-7xl mx-auto">
+                <div class="bg-black rounded-[3rem] overflow-hidden flex flex-col md:flex-row shadow-2xl shadow-primary/20">
+                    <div class="flex-1 p-20 text-white">
+                        <span class="text-primary text-xs font-black tracking-[0.5em] uppercase mb-8 inline-block">Visit Us</span>
+                        <h2 class="text-6xl font-black font-headline mb-12">FIND YOUR <br/> TABLE.</h2>
+                        
+                        <div class="space-y-10">
+                            <div class="flex gap-8 group">
+                                <span class="material-symbols-outlined text-primary text-3xl group-hover:scale-125 transition-transform">location_on</span>
+                                <div>
+                                    <p class="font-black text-xs uppercase tracking-[0.2em] text-white/40 mb-2">Location</p>
+                                    <p class="text-xl font-medium">Sheikh market gaddani, C, stop Hub,<br/>90250, Pakistan</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-8 group">
+                                <span class="material-symbols-outlined text-primary text-3xl group-hover:scale-125 transition-transform">call</span>
+                                <div>
+                                    <p class="font-black text-xs uppercase tracking-[0.2em] text-white/40 mb-2">Phone</p>
+                                    <p class="text-4xl font-black tracking-tighter cursor-pointer hover:text-primary transition-colors">+92 333 3312856</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-8 group">
+                                <span class="material-symbols-outlined text-primary text-3xl group-hover:scale-125 transition-transform">schedule</span>
+                                <div>
+                                    <p class="font-black text-xs uppercase tracking-[0.2em] text-white/40 mb-2">Hours</p>
+                                    <p class="text-xl font-medium">Daily: 12:00 PM - 1:00 AM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-1 min-h-[500px] relative">
+                         <img src="map_bg.jpg" class="w-full h-full object-cover">
+                         <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-20 bg-surface border-t border-black/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col items-center">
+            <h2 class="text-4xl font-black font-headline tracking-tighter mb-12 uppercase">Chiltan Nights</h2>
+            <div class="flex flex-wrap justify-center gap-12 mb-16">
+                <a href="#" class="text-xs font-black tracking-widest uppercase text-zinc-400 hover:text-primary">Privacy</a>
+                <a href="#" class="text-xs font-black tracking-widest uppercase text-zinc-400 hover:text-primary">Terms</a>
+                <a href="#" class="text-xs font-black tracking-widest uppercase text-zinc-400 hover:text-primary">Socials</a>
+                <a href="#" class="text-xs font-black tracking-widest uppercase text-zinc-400 hover:text-primary">Contact</a>
+            </div>
+            <p class="text-zinc-400 text-xs font-bold tracking-widest uppercase">© 2024 Chiltan Nights. Crafted for the Modern Maître D’.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

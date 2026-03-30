@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&family=Manrope:wght@400;500;600;700&display=swap');
+
+:root {
+    --primary: #004e5c;
+    --on-primary: #ffffff;
+    --secondary: #ffbf00;
+    --surface: #fcf9f8;
+    --on-surface: #001f26;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body.opacity-0 {
+    opacity: 0;
+}
+
+body {
+    opacity: 1;
+    transition: opacity 1.5s ease-in-out;
+}
+
+/* Animations */
+@keyframes reveal {
+    from {
+        clip-path: inset(0 0 100% 0);
+        transform: translateY(30px);
+    }
+    to {
+        clip-path: inset(0 0 0 0);
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-reveal {
+    animation: reveal 1.2s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+.animate-fade-in-up {
+    opacity: 0;
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+.delay-300 { animation-delay: 0.3s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* Custom Styles */
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.italic-font {
+    font-family: 'Epilogue';
+    font-style: italic;
+}
+
+/* Menu Tabs */
+.menu-tab-btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.menu-tab-btn.active {
+    background: var(--primary);
+    color: white;
+}
+
+.menu-tab-btn:not(.active):hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* Hero Parallax */
+#hero-image-container {
+    transition: transform 0.1s ease-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d4c5ab;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
